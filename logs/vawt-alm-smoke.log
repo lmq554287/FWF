@@ -1,0 +1,6 @@
+nohup: ignoring input
+CASE_DIR=/home/debianlinux/FWF/data/results/vawt_20261123_233703_alm
+RUN_KEY=894609d4a7a167850f90637bbf87262994d25d55157c5ad735a125d3cec4e4f9
+PROGRESS=0.030000|准备 VAWT 致动线算例
+ERROR=name 'library_name' is not defined
+INFO:    Cleanup error: while stopping driver for /var/lib/apptainer/mnt/session/final: fuse-overlayfs exited: fuse: reading device: Software caused connection abort

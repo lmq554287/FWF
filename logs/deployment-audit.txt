@@ -1,0 +1,50 @@
+FWF deployment audit
+2026-11-23T22:51:29+08:00
+
+host=10 ip=192.168.113.90
+debian=13.7 kernel=6.12.107+deb13-amd64 arch=x86_64
+apptainer=apptainer version 1.5.5
+
+APT
+apt-check=PASS
+apptainer=1.5.5
+fakeroot=1.37.1.1-1
+libsubid4:amd64=1:4.13+dfsg1-1+deb12u2
+libsubid5:amd64=1:4.17.4-2
+uidmap=1:4.17.4-2
+
+INSTALL
+launcher=PASS
+sif=PASS
+writable-overlay=PASS
+
+HISTORY
+runs=24
+images=75
+
+DESKTOP
+/home/debianlinux/.local/share/applications/fwf.desktop
+/home/debianlinux/.local/share/applications/fwf-history.desktop
+
+SMOKE
+real-worker-entered-snappyHexMesh=PASS (manually stopped by request)
+t420-smoke-dry-run=PASS
+
+GUI deployed 2026-11-23T23:09:23+08:00
+tkinter=8.6
+gui-files=PASS
+gui-menu=PASS
+gui-desktop=PASS
+9601 python3 /home/debianlinux/FWF/gui/fwf_gui.py
+bridge-dry-run=PASS
+history-runs=24
+history-images=75
+
+GUI visual upgrade 2026-11-23T23:18:46+08:00
+model_canvas_items=116
+history_image_preview=PASS
+history_images_for_test=2
+10672 python3 /home/debianlinux/FWF/gui/fwf_gui.py
+active_jobs=0
+apt-check=PASS
+gui-desktop=PASS

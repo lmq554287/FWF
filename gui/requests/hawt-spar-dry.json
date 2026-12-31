@@ -1,0 +1,20 @@
+{
+  "wind": 11.4,
+  "rpm": 12.0,
+  "end_time": 0.02,
+  "initial_dt": 0.01,
+  "wave_height": "auto",
+  "wave_period": "auto",
+  "water_depth": 320.0,
+  "target_cells": 80000,
+  "ranks": 1,
+  "mesh_level": 1,
+  "motion": true,
+  "local_inflow": true,
+  "abl": true,
+  "current": 0.0,
+  "output_root": "/home/debianlinux/FWF/data/smoke-tests",
+  "shape": "spar",
+  "diameter": 9.4,
+  "draft": 120.0
+}

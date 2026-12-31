@@ -1,0 +1,14 @@
+nohup: ignoring input
+CASE_DIR=/home/debianlinux/FWF/data/results/vawt_20261123_234654_real
+RUN_KEY=959bca165eb02881f7fee4b600204a14d59254389a2936e92a1920d924e56257
+PROGRESS=0.020000|两阶段耦合：准备 ALM 粗网格
+PROGRESS=0.028400|ALM 粗阶段：准备 VAWT 致动线算例
+PROGRESS=0.062000|ALM 粗阶段：VAWT 致动线求解
+PROGRESS=0.221600|ALM 粗阶段：生成 VAWT 致动线云图
+PROGRESS=0.310000|两阶段耦合：读取 ALM 粗场
+PROGRESS=0.360000|两阶段耦合：C 内核粗网格到细网格映射
+PROGRESS=0.420000|两阶段耦合：生成细网格 RANS 算例
+PROGRESS=0.500000|两阶段耦合：ALM 初场上的 kOmegaSST RANS
+PROGRESS=0.880000|两阶段耦合：生成最终云图与载荷
+RESULT={"solver": "crossFlow-ALM-to-kOmegaSST-RANS-v1", "study_mode": "vertical_real", "run_key": "959bca165eb02881f7fee4b600204a14d59254389a2936e92a1920d924e56257", "shape": "H-rotor VAWT coupled ALM + RANS", "field_kind": "ALM-initialized kOmegaSST fine RANS", "cells": 20336, "quality": "Mesh OK", "quality_ok": true, "mesh_image": "/home/debianlinux/FWF/data/results/vawt_20261123_234654_real/vawt_mesh.png", "wake_image": "/home/debianlinux/FWF/data/results/vawt_20261123_234654_real/vawt_wake.png", "torque_image": "/home/debianlinux/FWF/data/results/vawt_20261123_234654_real/vawt_torque.png", "image": "/home/debianlinux/FWF/data/results/vawt_20261123_234654_real/vawt_wake.png", "seconds": 25.87, "coarse_cells": 20336, "fine_cells": 20336, "coupling": {"stage": "complete", "coarse_target_cells": 20000, "fine_target_cells": 20000, "coarse_counts": [41, 31, 16], "fine_counts": [41, 31, 16], "field_mapping": {"mapped_cells": 20336, "field_count": 3, "source_minimum": -0.509538, "source_maximum": 10.1142, "target_minimum": -0.509538, "target_maximum": 10.1142, "source_mean": 3.332350177015461, "target_mean": 3.332350177015461, "relative_mean_error": 0.0, "checksum": 1236055814961839816}, "coarse_cp": 0.262385, "fine_cp": 0.2619}, "cp": 0.2619, "ct": 0.368554, "thrust_N": 7223.658400000001, "lateral_force_N": 1246.96425, "power_W": 5133240.000000001, "torque_Nm": 16426.368000000002}
+INFO:    Cleanup error: while stopping driver for /var/lib/apptainer/mnt/session/final: fuse-overlayfs exited: fuse: reading device: Software caused connection abort

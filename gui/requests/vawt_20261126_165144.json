@@ -1,0 +1,20 @@
+{
+  "diameter": 38.0,
+  "blade_height": 62.0,
+  "blade_count": 3,
+  "chord": 2.6,
+  "support_levels": 3,
+  "support_radius": 0.32,
+  "thickness_ratio": 0.18,
+  "rotor_bottom": 18.0,
+  "tip_speed_ratio": 2.5,
+  "rated_power_mw": 1.5,
+  "target_cells": 160000,
+  "max_iterations": 240,
+  "wind": 11.4,
+  "wave_height": 2.0,
+  "wave_period": 8.0,
+  "ranks": 1,
+  "mode": "vertical_real",
+  "output_root": "/home/debianlinux/FWF/data/results"
+}

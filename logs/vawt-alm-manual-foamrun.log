@@ -1,0 +1,92 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  12
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 12-86e126a7bc4d
+Exec   : foamRun -solver incompressibleFluid
+Date   : Nov 23 2026
+Time   : 23:39:46
+Host   : "10"
+PID    : 14974
+I/O    : uncollated
+Case   : /home/debianlinux/FWF/data/results/vawt_20261123_233901_alm
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+--> FOAM Warning : 
+    From function void* Foam::dlOpen(const fileName&, bool)
+    in file POSIX.C at line 1247
+    dlopen error : libfloatingTurbinesFoam.dll: cannot open shared object file: No such file or directory
+--> FOAM Warning : 
+    From function bool Foam::dlLibraryTable::open(const Foam::fileName&, bool)
+    in file db/dynamicLibrary/dlLibraryTable/dlLibraryTable.C at line 106
+    could not load "libfloatingTurbinesFoam.dll"
+Create mesh for time = 0
+
+Selecting solver incompressibleFluid
+Selecting viscosity model constant
+Selecting turbulence model type laminar
+Selecting laminar stress model Stokes
+No MRF models present
+
+Creating fvModels from "constant/fvModels"
+
+Selecting finite volume model type crossFlowTurbineALSource
+
+
+--> FOAM FATAL IO ERROR: 
+Unknown fvModel crossFlowTurbineALSource
+
+Valid fvModels are:
+
+31
+(
+acceleration
+accelerationSource
+actuationDisk
+actuationDiskSource
+buoyancyEnergy
+buoyancyForce
+coded
+coefficientMassTransfer
+coefficientPhaseChange
+effectivenessHeatExchanger
+effectivenessHeatExchangerSource
+explicitPorositySource
+heatSource
+massSource
+phaseLimitStabilisation
+porosityForce
+radialActuationDisk
+radialActuationDiskSource
+semiImplicitSource
+sixDoFAcceleration
+sixDoFAccelerationSource
+solidEquilibriumEnergySource
+solidThermalEquilibrium
+solidificationMelting
+solidificationMeltingSource
+viscousHeating
+volumeBlockage
+volumeFractionSource
+volumeSource
+zeroDimensionalFixedPressure
+zeroDimensionalMassSource
+)
+
+
+file: /home/debianlinux/FWF/data/results/vawt_20261123_233901_alm/constant/fvModels/rotor from line 16 to line 101.
+
+    From function static Foam::autoPtr<Foam::fvModel> Foam::fvModel::New(const Foam::word&, const Foam::fvMesh&, const Foam::dictionary&)
+    in file cfdTools/general/fvModels/fvModel.C at line 140.
+
+FOAM exiting
+

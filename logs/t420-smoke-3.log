@@ -1,0 +1,30 @@
+
+求解参数（直接回车采用默认值）
+浮体类型 (spar/semi/barge) [semi]: 浮体直径 m [60]: 吃水深度 m [24]: 风速 m/s [11.4]: 风轮转速 rpm [12]: 仿真时长 s [20]: 初始时间步长 s [0.02]: 波高 m [auto]: 波周期 s [auto]: 水深 m [320]: 请输入有效数值
+水深 m [320]: 目标网格数 [930000]: 并行核数 [4]: 
+==============================================================
+Floating Wind Framework · Linux Solver
+k-ω SST · VOF air/water · Stokes5 · Blade MRF · 6DOF
+==============================================================
+  浮体           semi
+  直径 m         60.0
+  吃水 m         24.0
+  风速 m/s       11.4
+  转速 rpm       12.0
+  仿真时长 s       1.0
+  初始 dt s      0.02
+  波高 m         auto
+  波周期 s        auto
+  水深 m         320.0
+  目标网格         80000
+  并行核数         1
+
+算例目录: /home/debianlinux/FWF/data/results/vof_20261123_224236_d46ed989
+等待 worker 状态
+[  0.0%] 初始化算例
+等待 worker 状态
+[  2.0%] 计算原生网格缓存键
+[  2.0%] 生成背景网格（504×378×251 m）
+[ 10.0%] 贴体加密：立柱、自由液面、尾流
+INFO:    Terminating fuse-overlayfs after timeout
+INFO:    Timeouts can be caused by a running background process

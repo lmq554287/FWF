@@ -1,0 +1,16 @@
+{
+  "shape": "semi",
+  "diameter": 60,
+  "draft": 24,
+  "wind": 11.4,
+  "rpm": 12,
+  "end_time": 1,
+  "initial_dt": 0.02,
+  "wave_height": "auto",
+  "wave_period": "auto",
+  "water_depth": 320,
+  "target_cells": 80000,
+  "ranks": 1,
+  "mesh_level": 2,
+  "output_root": "/home/debianlinux/FWF/data/results"
+}

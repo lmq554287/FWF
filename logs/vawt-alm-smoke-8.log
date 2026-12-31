@@ -1,0 +1,7 @@
+nohup: ignoring input
+CASE_DIR=/home/debianlinux/FWF/data/results/vawt_20261123_234550_alm
+RUN_KEY=894609d4a7a167850f90637bbf87262994d25d55157c5ad735a125d3cec4e4f9
+PROGRESS=0.030000|准备 VAWT 致动线算例
+PROGRESS=0.150000|VAWT 致动线求解
+PROGRESS=0.720000|生成 VAWT 致动线云图
+RESULT={"solver": "floatingTurbinesFoam_crossFlow_ALM_v1", "study_mode": "vertical_alm", "run_key": "894609d4a7a167850f90637bbf87262994d25d55157c5ad735a125d3cec4e4f9", "cells": 20336, "quality": "Mesh OK", "quality_ok": true, "mesh_image": "/home/debianlinux/FWF/data/results/vawt_20261123_234550_alm/vawt_mesh.png", "wake_image": "/home/debianlinux/FWF/data/results/vawt_20261123_234550_alm/vawt_wake.png", "torque_image": "/home/debianlinux/FWF/data/results/vawt_20261123_234550_alm/vawt_torque.png", "shape": "H-rotor VAWT actuator line", "cp": 0.262385, "ct": 0.368157, "thrust_N": 7215.877200000002, "lateral_force_N": 1224.300525, "power_W": 5142745.999999999, "torque_Nm": 16456.787200000002, "field_kind": "actuator-line fixed-mesh steady solve", "seconds": 15.15, "blade_count": 3, "tip_speed_ratio": 2.5}

@@ -1,0 +1,55 @@
+nohup: ignoring input
+CASE_DIR=/home/debianlinux/FWF/data/results/vawt_20261123_234433_alm
+RUN_KEY=894609d4a7a167850f90637bbf87262994d25d55157c5ad735a125d3cec4e4f9
+PROGRESS=0.030000|准备 VAWT 致动线算例
+PROGRESS=0.150000|VAWT 致动线求解
+PROGRESS=0.720000|生成 VAWT 致动线云图
+ERROR=ParaView post-processing failed:
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+
+Loguru caught a signal: SIGSEGV
+Stack trace:
+34      0x55a1e2b1d705 /usr/bin/pvpython(+0x2705) [0x55a1e2b1d705]
+33      0x7f5a9402a28b __libc_start_main + 139
+32      0x7f5a9402a1ca /usr/lib/x86_64-linux-gnu/libc.so.6(+0x2a1ca) [0x7f5a9402a1ca]
+31      0x55a1e2b1e085 /usr/bin/pvpython(+0x3085) [0x55a1e2b1e085]
+30      0x55a1e2b1dec6 /usr/bin/pvpython(+0x2ec6) [0x55a1e2b1dec6]
+29      0x7f5a9437ad4b vtkPythonInterpreter::PyMain(int, char**) + 895
+28      0x7f5a9112639c Py_RunMain + 28
+27      0x7f5a91125ec1 /usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0(+0x325ec1) [0x7f5a91125ec1]
+26      0x7f5a910fe7b9 _PyRun_AnyFileObject + 73
+25      0x7f5a910fe1dc _PyRun_SimpleFileObject + 364
+24      0x7f5a910fb34c /usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0(+0x2fb34c) [0x7f5a910fb34c]
+23      0x7f5a910fb228 /usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0(+0x2fb228) [0x7f5a910fb228]
+22      0x7f5a910a091f PyEval_EvalCode + 527
+21      0x7f5a90f19dec _PyEval_EvalFrameDefault + 2284
+20      0x7f5a90f8485c _PyObject_Call + 92
+19      0x7f5a90fdf498 /usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0(+0x1df498) [0x7f5a90fdf498]
+18      0x7f5a61434ba2 /usr/lib/python3/dist-packages/paraview/modules/vtkRemotingViews.so(+0x234ba2) [0x7f5a61434ba2]
+17      0x7f5a8e201b2f vtkSMViewProxy::StillRender() + 815
+16      0x7f5a9244bee6 vtkSMProxy::ExecuteStream(vtkClientServerStream const&, bool, unsigned int) + 174
+15      0x7f5a922dfec0 vtkPVSessionBase::ExecuteStream(unsigned int, vtkClientServerStream const&, bool) + 100
+14      0x7f5a922e3f8e vtkPVSessionCore::ExecuteStream(unsigned int, vtkClientServerStream const&, bool) + 520
+13      0x7f5a922e41fe vtkPVSessionCore::ExecuteStreamInternal(vtkClientServerStream const&, bool) + 254
+12      0x7f5a943203b1 vtkClientServerInterpreter::ProcessStream(vtkClientServerStream const&) + 51
+11      0x7f5a94320552 vtkClientServerInterpreter::ProcessOneMessage(vtkClientServerStream const&, int) + 368
+10      0x7f5a94321109 vtkClientServerInterpreter::ProcessCommandInvoke(vtkClientServerStream const&, int) + 517
+9       0x7f5a94322f00 vtkClientServerInterpreter::CallCommandFunction(char const*, vtkObjectBase*, char const*, vtkClientServerStream const&, vtkClientServerStream&) + 886
+8       0x7f5a92ba162a vtkPVRenderViewCommand(vtkClientServerInterpreter*, vtkObjectBase*, char const*, vtkClientServerStream const&, vtkClientServerStream&, void*) + 4819
+7       0x7f5a8e0d88cd vtkPVRenderView::StillRender() + 265
+6       0x7f5a8e0d9d65 vtkPVRenderView::Render(bool, bool) + 4779
+5       0x7f5a8a30df3c vtkXOpenGLRenderWindow::Render() + 162
+4       0x7f5a8a1f9706 vtkOpenGLRenderWindow::Render() + 132
+3       0x7f5a88a2d245 vtkRenderWindow::Render() + 815
+2       0x7f5a8b09c628 vtkXRenderWindowInteractor::Initialize() + 1800
+1       0x7f5a86d08a72 XSync + 34
+0       0x7f5a94045330 /usr/lib/x86_64-linux-gnu/libc.so.6(+0x45330) [0x7f5a94045330]
+(   7.174s) [paraview        ]                       :0     FATL| Signal: SIGSEGV
+

@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+BIN_DIR="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+ROOT="$(CDPATH= cd -- "${BIN_DIR}/.." && pwd -P)"
+SIF="${FWF_IMAGE:-${ROOT}/lib/fwf-linux-x86_64.sif}"
+DATA_ROOT="${FWF_DATA_ROOT:-${ROOT}/data/results}"
+
+if [[ ! -f "${SIF}" ]]; then
+    echo "Missing container image: ${SIF}" >&2
+    exit 1
+fi
+
+RUNTIME="${FWF_CONTAINER_RUNTIME:-}"
+if [[ -z "${RUNTIME}" ]]; then
+    RUNTIME="$(command -v apptainer || command -v singularity || true)"
+fi
+if [[ -z "${RUNTIME}" || ! -x "${RUNTIME}" ]]; then
+    cat >&2 <<'EOF'
+No Apptainer or Singularity runtime was found.
+
+The CFD tools are inside the SIF image, but Linux still needs one container
+runtime to mount that image. Ask the server administrator to install
+Apptainer, or make an existing module available and run:
+
+  export FWF_CONTAINER_RUNTIME=/path/to/apptainer
+
+No root permission is needed to run the solver once the runtime is available.
+EOF
+    exit 127
+fi
+
+mkdir -p -- "${DATA_ROOT}"
+DATA_ROOT="$(CDPATH= cd -- "${DATA_ROOT}" && pwd -P)"
+
+# Closing an SSH session sends SIGHUP. Ignoring it lets the supervised solver
+# finish after the terminal disconnects; Ctrl-C and SIGTERM remain available.
+trap '' HUP
+exec "${RUNTIME}" exec \
+    --cleanenv \
+    --bind "${DATA_ROOT}:${DATA_ROOT}" \
+    --pwd "${DATA_ROOT}" \
+    --env "FWF_DATA_ROOT=${DATA_ROOT}" \
+    "${SIF}" \
+    /opt/fwf/launcher.sh \
+    "$@"

@@ -1,0 +1,84 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      fvModels;
+}
+
+libs
+(
+    "libfloatingTurbinesFoam.dll"
+);
+
+rotor
+{
+    type            crossFlowTurbineALSource;
+    active          on;
+    selectionMode   cellSet;
+    cellSet         turbine;
+
+    fieldNames      (U);
+    origin          (0 0 0);
+    axis            (0 0 1);
+    freeStreamVelocity (10 0 0);
+    tipSpeedRatio   2.5;
+    rotorRadius     2.0;
+
+    dynamicStall
+    {
+        active off;
+        dynamicStallModel LeishmanBeddoes;
+    }
+
+    blades
+    {
+        blade1
+        {
+            nElements 2;
+            elementProfiles (naca0018);
+            elementData
+            (
+                (-0.3 1.25 0 0.35 0.25 0)
+                (0.3 1.85 0 0.35 0.25 0)
+            );
+        }
+        blade2
+        {
+            nElements 2;
+            elementProfiles (naca0018);
+            azimuthalOffset 120;
+            elementData
+            (
+                (-0.3 1.25 120 0.35 0.25 0)
+                (0.3 1.85 120 0.35 0.25 0)
+            );
+        }
+        blade3
+        {
+            nElements 2;
+            elementProfiles (naca0018);
+            azimuthalOffset 240;
+            elementData
+            (
+                (-0.3 1.25 240 0.35 0.25 0)
+                (0.3 1.85 240 0.35 0.25 0)
+            );
+        }
+    }
+
+    profileData
+    {
+        naca0018
+        {
+            data
+            (
+                (-180 0 0.02)
+                (-10  0.40 0.02)
+                (0    0     0.012)
+                (10   0.40 0.02)
+                (180  0     0.02)
+            );
+        }
+    }
+}
